@@ -6,7 +6,6 @@
 
   <h3>Untitled, on purpose.</h3>
 
-  <p>No account. No ads. No tracking. Your data stays on your device.</p>
 </div>
 
 &nbsp;
