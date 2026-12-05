@@ -15,21 +15,23 @@
 
 <table>
   <tr>
-    <td width="112" align="center">
+    <td width="112" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-icon.png" alt="" width="88" />
     </td>
-    <td>
+    <td valign="top">
       <h3><a href="https://github.com/untitledapps/notes">Untitled Notes</a></h3>
       Notes, tasks, groceries. That's it.<br />
       <sub>Android 12+ · Works offline · GPL-3.0</sub>
+      <br /><br />
+      <a href="https://github.com/untitledapps/notes/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.png" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.png" alt="Download the APK" height="44" /></picture></a>&nbsp;
+      <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/untitledapps/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-dark.png" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-light.png" alt="Get it on Obtainium" height="44" /></picture></a>
     </td>
-    <td align="center">
-      <a href="https://github.com/untitledapps/notes/releases/latest">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.png" />
-          <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.png" alt="Download the APK" width="200" />
-        </picture>
-      </a>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-notes.png" alt="Notes" width="210" />&nbsp;
+      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-tasks.png" alt="Tasks" width="210" />&nbsp;
+      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-groceries.png" alt="Groceries" width="210" />
     </td>
   </tr>
 </table>
@@ -43,3 +45,14 @@
 ## Get involved
 
 Found a bug or have an idea? Open an issue in the app's repository. Pull requests are welcome.
+
+&nbsp;
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/mark-dark.png" />
+    <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/mark-light.png" alt="" width="32" />
+  </picture>
+  <br />
+  <sub>Made with 💜 by <a href="https://github.com/Lythedd">Lythed</a></sub>
+</div>
