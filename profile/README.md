@@ -1,7 +1,45 @@
-Small Android apps that do one thing and stay out of the way. Offline, no account, no ads.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/wordmark-dark.png" />
+    <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/wordmark-light.png" alt="untitled" width="380" />
+  </picture>
 
-| App | What it does |
-| --- | --- |
-| [Untitled Notes](https://github.com/untitledapps/notes) | Notes, tasks, groceries. That's it. |
+  <h3>Untitled, on purpose.</h3>
 
-Everything here is free software under the GPL-3.0.
+  <p>No account. No ads. No tracking. Your data stays on your device.</p>
+</div>
+
+&nbsp;
+
+## Apps
+
+<table>
+  <tr>
+    <td width="112" align="center">
+      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-icon.png" alt="" width="88" />
+    </td>
+    <td>
+      <h3><a href="https://github.com/untitledapps/notes">Untitled Notes</a></h3>
+      Notes, tasks, groceries. That's it.<br />
+      <sub>Android 12+ · Works offline · GPL-3.0</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/untitledapps/notes/releases/latest">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.png" />
+          <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.png" alt="Download the APK" width="200" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+## How we build
+
+- **Offline first.** Nothing needs a server. Most apps don't even ask for Internet access.
+- **One job each.** An app does its thing and gets out of the way.
+- **Free software.** Every line is here, under the GPL-3.0.
+
+## Get involved
+
+Found a bug or have an idea? Open an issue in the app's repository. Pull requests are welcome.
