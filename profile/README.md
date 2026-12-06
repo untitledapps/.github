@@ -25,33 +25,4 @@
       <a href="https://github.com/untitledapps/notes/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.svg" alt="Download the APK" height="44" /></picture></a>&nbsp;
       <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/untitledapps/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-light.svg" alt="Get it on Obtainium" height="44" /></picture></a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-notes.png" alt="Notes" width="210" />&nbsp;
-      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-tasks.png" alt="Tasks" width="210" />&nbsp;
-      <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-groceries.png" alt="Groceries" width="210" />
-    </td>
-  </tr>
 </table>
-
-## How we build
-
-- **Offline first.** Nothing needs a server. Most apps don't even ask for Internet access.
-- **One job each.** An app does its thing and gets out of the way.
-- **Free software.** Every line is here, under the GPL-3.0.
-
-## Get involved
-
-Found a bug or have an idea? Open an issue in the app's repository. Pull requests are welcome.
-
-&nbsp;
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/mark-dark.png" />
-    <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/mark-light.png" alt="" width="32" />
-  </picture>
-  <br />
-  <sub>Made with 💜 by <a href="https://github.com/Lythedd">Lythed</a></sub>
-</div>
