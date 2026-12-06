@@ -22,8 +22,8 @@
       Notes, tasks, groceries. That's it.<br />
       <sub>Android 12+ · Works offline · GPL-3.0</sub>
       <br /><br />
-      <a href="https://github.com/untitledapps/notes/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.png" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.png" alt="Download the APK" height="44" /></picture></a>&nbsp;
-      <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/untitledapps/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-dark.png" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-light.png" alt="Get it on Obtainium" height="44" /></picture></a>
+      <a href="https://github.com/untitledapps/notes/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.svg" alt="Download the APK" height="44" /></picture></a>&nbsp;
+      <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/untitledapps/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-light.svg" alt="Get it on Obtainium" height="44" /></picture></a>
     </td>
   </tr>
   <tr>
