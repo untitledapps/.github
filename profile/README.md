@@ -19,7 +19,7 @@
     </td>
     <td valign="top">
       <h3><a href="https://github.com/untitledapps/notes">Untitled Notes</a></h3>
-      Notes, tasks, groceries. That's it.<br />
+      Notes, tasks, groceries.<br />
       <sub>Android 8+ · Works offline · GPL-3.0</sub>
       <br /><br />
       <a href="https://github.com/untitledapps/notes/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.svg" alt="Download the APK" height="44" /></picture></a>&nbsp;
