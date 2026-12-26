@@ -38,8 +38,8 @@
       Type, find, open.<br />
       <sub>Android 8+ · GPL-3.0</sub>
       <br /><br />
-      <b>Coming soon</b>
-      <br /><br />
+      <a href="https://github.com/untitledapps/launcher/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/download-light.svg" alt="Download the APK" height="44" /></picture></a>&nbsp;
+      <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/untitledapps/launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-light.svg" alt="Get it on Obtainium" height="44" /></picture></a>
     </td>
   </tr>
 </table>
