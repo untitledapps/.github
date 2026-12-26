@@ -17,7 +17,7 @@
     <td width="112" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/notes-icon.png" alt="" width="88" />
     </td>
-    <td valign="top">
+    <td width="416" valign="top">
       <h3><a href="https://github.com/untitledapps/notes">Untitled Notes</a></h3>
       Notes, tasks, groceries.<br />
       <sub>Android 8+ · Works offline · GPL-3.0</sub>
@@ -26,14 +26,20 @@
       <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/untitledapps/notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-dark.svg" /><img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/obtainium-light.svg" alt="Get it on Obtainium" height="44" /></picture></a>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="112" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/untitledapps/.github/main/profile/assets/launcher-icon.png" alt="" width="88" />
     </td>
-    <td valign="top">
+    <td width="416" valign="top">
       <h3><a href="https://github.com/untitledapps/launcher">Untitled Launcher</a></h3>
       Type, find, open.<br />
-      <sub>Coming soon · Android 8+ · GPL-3.0</sub>
+      <sub>Android 8+ · GPL-3.0</sub>
+      <br /><br />
+      <b>Coming soon</b>
+      <br /><br />
     </td>
   </tr>
 </table>
